@@ -1,71 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
-  <title id="title">Reminder Bot - умные напоминания в Telegram</title>
-  <desc id="desc">Синяя обложка с логотипом-часами, слоганом «Пиши. Говори. Не забывай.» и примером напоминания на завтра в 09:00.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title description">
+  <title id="title">Reminder Bot</title>
+  <desc id="description">Пример напоминания на 09:00. На циферблате в облаке сообщения показано время из примера.</desc>
   <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#09162D"/>
-      <stop offset=".55" stop-color="#102849"/>
-      <stop offset="1" stop-color="#143C61"/>
-    </linearGradient>
-    <linearGradient id="highlight" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#8AE9FF"/>
-      <stop offset="1" stop-color="#4EACFF"/>
-    </linearGradient>
-    <linearGradient id="bubble" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#3089E8"/>
-      <stop offset="1" stop-color="#2365C5"/>
-    </linearGradient>
-    <radialGradient id="halo">
-      <stop offset="0" stop-color="#4EA4F9" stop-opacity=".26"/>
-      <stop offset="1" stop-color="#4EA4F9" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
-      <feDropShadow dx="0" dy="17" stdDeviation="20" flood-color="#020A1B" flood-opacity=".44"/>
-    </filter>
+<linearGradient id="base" x2="1" y2="1"><stop offset="0" stop-color="#071732"/><stop offset="0.5" stop-color="#113267"/><stop offset="1" stop-color="#1859A6"/></linearGradient>
+<radialGradient id="mist"><stop offset="0" stop-color="#07C5FF" stop-opacity="0.56"/><stop offset="1" stop-color="#07C5FF" stop-opacity="0"/></radialGradient>
+<linearGradient id="steel" x2="1" y2="1"><stop offset="0" stop-color="#F7FCFF"/><stop offset="0.5" stop-color="#86DCFF"/><stop offset="1" stop-color="#3382F0"/></linearGradient>
+<linearGradient id="clock" x2="0" y2="1"><stop offset="0" stop-color="#D8F5FF"/><stop offset="0.5" stop-color="#FFFFFF"/><stop offset="1" stop-color="#BBE4FF"/></linearGradient>
+<linearGradient id="chat" x2="1" y2="1"><stop offset="0" stop-color="#99EBFF"/><stop offset="0.5" stop-color="#4FA8FE"/><stop offset="1" stop-color="#216ADB"/></linearGradient>
+<linearGradient id="red" x2="1" y2="1"><stop offset="0" stop-color="#FFE59B"/><stop offset="1" stop-color="#FF943F"/></linearGradient>
+    <clipPath id="frame"><rect width="1200" height="440" rx="24"/></clipPath>
   </defs>
-  <rect width="1200" height="440" rx="24" fill="url(#background)"/>
-  <circle cx="990" cy="100" r="310" fill="url(#halo)"/>
-  <circle cx="1180" cy="405" r="260" fill="none" stroke="#7ACFFE" stroke-opacity=".12" stroke-width="2"/>
-  <circle cx="1180" cy="405" r="205" fill="none" stroke="#7ACFFE" stroke-opacity=".10" stroke-width="2"/>
-  <circle cx="72" cy="401" r="170" fill="none" stroke="#8AD3FB" stroke-opacity=".07" stroke-width="2"/>
-  <path d="M0 395 H1200 M0 360 H1200" stroke="#B8E9FF" stroke-opacity=".035"/>
-  <g transform="translate(72 65)">
-    <rect x="0" y="0" width="58" height="58" rx="17" fill="#2869B7"/>
-    <circle cx="29" cy="29" r="18.5" fill="none" stroke="#FFFFFF" stroke-width="4"/>
-    <path d="M29 16.5 V29 L39 23" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="29" cy="29" r="3" fill="#80E8FF"/>
-    <text x="77" y="38" fill="#F1F8FF" font-family="Segoe UI, Arial, sans-serif" font-size="29" font-weight="750" letter-spacing="-.6">Reminder <tspan fill="#8AE9FF">Bot</tspan></text>
-  </g>
-  <g font-family="Segoe UI, Arial, sans-serif">
-    <text x="72" y="195" fill="#F9FCFF" font-size="43" font-weight="750" letter-spacing="-.9">Пиши. Говори.</text>
-    <text x="72" y="248" fill="url(#highlight)" font-size="43" font-weight="750" letter-spacing="-.9">Не забывай.</text>
-    <text x="74" y="295" fill="#C9DBEE" font-size="19">Умные напоминания в Telegram</text>
-    <text x="74" y="326" fill="#C9DBEE" font-size="17">Без сложных форм и лишних действий</text>
-  </g>
-  <g font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="15">
-    <rect x="72" y="362" width="110" height="34" rx="17" fill="#22466B" stroke="#407197" stroke-opacity=".65"/>
-    <text x="127" y="384" text-anchor="middle" fill="#E4F4FF">Текст</text>
-    <rect x="193" y="362" width="110" height="34" rx="17" fill="#22466B" stroke="#407197" stroke-opacity=".65"/>
-    <text x="248" y="384" text-anchor="middle" fill="#E4F4FF">Голос</text>
-    <rect x="314" y="362" width="127" height="34" rx="17" fill="#22466B" stroke="#407197" stroke-opacity=".65"/>
-    <text x="377.5" y="384" text-anchor="middle" fill="#E4F4FF">Повторы</text>
-  </g>
-  <g filter="url(#shadow)" font-family="Segoe UI, Arial, sans-serif">
-    <rect x="678" y="52" width="448" height="335" rx="25" fill="#10243F" stroke="#47759E" stroke-opacity=".8" stroke-width="1.5"/>
-    <circle cx="714" cy="84" r="5" fill="#5E86A6"/>
-    <circle cx="732" cy="84" r="5" fill="#5E86A6"/>
-    <circle cx="750" cy="84" r="5" fill="#5E86A6"/>
-    <text x="1085" y="90" text-anchor="end" fill="#A7CBE7" font-size="12" font-weight="700" letter-spacing="1.4">ПРИМЕР ДИАЛОГА</text>
-    <rect x="745" y="123" width="337" height="82" rx="19" fill="url(#bubble)"/>
-    <path d="M1067 196 L1087 207 L1081 187" fill="#256CCB"/>
-    <text x="766" y="153" fill="#FFFFFF" font-size="18" font-weight="650">Напомни завтра в 9</text>
-    <text x="766" y="180" fill="#FFFFFF" font-size="18" font-weight="650">позвонить маме</text>
-    <rect x="718" y="226" width="372" height="127" rx="18" fill="#1B3858" stroke="#47779F" stroke-opacity=".8"/>
-    <circle cx="750" cy="263" r="15" fill="#1F927E"/>
-    <path d="M743 263 L748 268 L758 257" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="776" y="268" fill="#F3FBFF" font-size="17" font-weight="700">Напоминание создано</text>
-    <text x="747" y="301" fill="#BCD6E9" font-size="16">Завтра, 09:00</text>
-    <rect x="746" y="315" width="135" height="23" rx="11.5" fill="#275075"/>
-    <text x="813.5" y="331" text-anchor="middle" fill="#AEE9FF" font-size="12" font-weight="650">По местному времени</text>
+  <g clip-path="url(#frame)" font-family="Arial, Helvetica, Liberation Sans, sans-serif">
+<g transform="scale(.83334)" >
+<rect x="0" y="0" width="1440" height="528" rx="0" fill="url(#base)" opacity="1"/>
+<ellipse cx="1055" cy="195" rx="510" ry="388" fill="url(#mist)"/>
+<circle cx="1117" cy="248" r="241" fill="none" stroke="#AFEDFF" stroke-width="1.6" opacity="0.27"/>
+<circle cx="1117" cy="248" r="277" fill="none" stroke="#AFEDFF" stroke-width="1.6" opacity="0.23"/>
+<circle cx="1117" cy="248" r="313" fill="none" stroke="#AFEDFF" stroke-width="1.6" opacity="0.19"/>
+<circle cx="1117" cy="248" r="349" fill="none" stroke="#AFEDFF" stroke-width="1.6" opacity="0.15"/>
+<circle cx="1117" cy="248" r="385" fill="none" stroke="#AFEDFF" stroke-width="1.6" opacity="0.11"/>
+<rect x="776" y="236" width="13" height="24" rx="6" fill="#81E9FF" opacity="0.8"/>
+<rect x="815" y="218.5" width="13" height="59" rx="6" fill="#81E9FF" opacity="0.48"/>
+<rect x="854" y="180.5" width="13" height="135" rx="6" fill="#81E9FF" opacity="0.8"/>
+<rect x="893" y="205" width="13" height="86" rx="6" fill="#81E9FF" opacity="0.48"/>
+<rect x="932" y="166.5" width="13" height="163" rx="6" fill="#81E9FF" opacity="0.8"/>
+<rect x="971" y="215" width="13" height="66" rx="6" fill="#81E9FF" opacity="0.48"/>
+<rect x="1010" y="157" width="13" height="182" rx="6" fill="#81E9FF" opacity="0.8"/>
+<rect x="1049" y="190.5" width="13" height="115" rx="6" fill="#81E9FF" opacity="0.48"/>
+<rect x="1088" y="211" width="13" height="74" rx="6" fill="#81E9FF" opacity="0.8"/>
+<rect x="1127" y="166" width="13" height="164" rx="6" fill="#81E9FF" opacity="0.48"/>
+<rect x="1166" y="202" width="13" height="92" rx="6" fill="#81E9FF" opacity="0.8"/>
+<rect x="1205" y="220.5" width="13" height="55" rx="6" fill="#81E9FF" opacity="0.48"/>
+<rect x="1244" y="188" width="13" height="120" rx="6" fill="#81E9FF" opacity="0.8"/>
+<rect x="1283" y="169.5" width="13" height="157" rx="6" fill="#81E9FF" opacity="0.48"/>
+<rect x="1322" y="205" width="13" height="86" rx="6" fill="#81E9FF" opacity="0.8"/>
+<rect x="1361" y="215" width="13" height="66" rx="6" fill="#81E9FF" opacity="0.48"/>
+<rect x="1400" y="234" width="13" height="28" rx="6" fill="#81E9FF" opacity="0.8"/>
+<g transform="translate(1123 244) rotate(-9)" >
+<path d="M-196 7C-196 -125 -101 -197 11 -197S219 -112 219 5S135 212 9 212Q-46 212 -84 194L-195 222Q-213 227 -205 205L-164 120Q-196 66 -196 7Z" fill="#12509E" stroke="#326DCA" stroke-width="4" opacity="1"/><path d="M-199 0C-199 -124 -112 -205 4 -205S212 -120 212 -2S126 199 4 199Q-46 199 -92 182L-204 213Q-219 217 -213 200L-174 104Q-199 67 -199 0Z" fill="url(#chat)" stroke="#ACEEFF" stroke-width="4" opacity="1"/>
+</g>
+<circle cx="1125" cy="246" r="171" fill="url(#steel)" stroke="#CAEFFF" stroke-width="2" opacity="1"/>
+<circle cx="1125" cy="246" r="153" fill="url(#clock)" stroke="#317BCD" stroke-width="6" opacity="1"/>
+<path d="M1244 246L1259 246" fill="none" stroke="#1B5693" stroke-width="9" opacity="1"/>
+<path d="M1228.06 305.5L1241.05 313" fill="none" stroke="#1B5693" stroke-width="5" opacity="1"/>
+<path d="M1184.5 349.06L1192 362.05" fill="none" stroke="#1B5693" stroke-width="5" opacity="1"/>
+<path d="M1125 365L1125 380" fill="none" stroke="#1B5693" stroke-width="9" opacity="1"/>
+<path d="M1065.5 349.06L1058 362.05" fill="none" stroke="#1B5693" stroke-width="5" opacity="1"/>
+<path d="M1021.94 305.5L1008.95 313" fill="none" stroke="#1B5693" stroke-width="5" opacity="1"/>
+<path d="M1006 246L991 246" fill="none" stroke="#1B5693" stroke-width="9" opacity="1"/>
+<path d="M1021.94 186.5L1008.95 179" fill="none" stroke="#1B5693" stroke-width="5" opacity="1"/>
+<path d="M1065.5 142.94L1058 129.95" fill="none" stroke="#1B5693" stroke-width="5" opacity="1"/>
+<path d="M1125 127L1125 112" fill="none" stroke="#1B5693" stroke-width="9" opacity="1"/>
+<path d="M1184.5 142.94L1192 129.95" fill="none" stroke="#1B5693" stroke-width="5" opacity="1"/>
+<path d="M1228.06 186.5L1241.05 179" fill="none" stroke="#1B5693" stroke-width="5" opacity="1"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M1039 246H1125V147" fill="none" stroke="#0E3767" stroke-width="18" opacity="1"/>
+<path d="M1125 246L1207 312" fill="none" stroke="#FD813D" stroke-width="4" opacity="1"/>
+<circle cx="1125" cy="246" r="15" fill="url(#red)" stroke="#0F376D" stroke-width="6" opacity="1"/>
+</g>
+<g transform="translate(1261 389)" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="0" cy="0" r="62" fill="#1959A9" stroke="none" stroke-width="1" opacity="1"/><circle cx="0" cy="-7" r="61" fill="url(#red)" stroke="#FFE8A9" stroke-width="4" opacity="1"/><path d="M-26 -7L-8 12L29 -26" fill="none" stroke="#133962" stroke-width="12" opacity="1"/>
+</g>
+<g transform="translate(892 100) scale(1.6)" >
+<path d="M0 -10Q0 0 10 0Q0 0 0 10Q0 0 -10 0Q0 0 0 -10" fill="#CBFCFF" stroke="none" stroke-width="1" opacity="1"/>
+</g>
+<g transform="translate(1357 72) scale(2.3)" >
+<path d="M0 -10Q0 0 10 0Q0 0 0 10Q0 0 -10 0Q0 0 0 -10" fill="#FDF3BB" stroke="none" stroke-width="1" opacity="1"/>
+</g>
+<g transform="translate(77 65)" >
+<path d="M1 22L66 0L51 53L34 38L23 47L22 32L49 14L18 28Z" fill="#9DEAFF" stroke="none" stroke-width="1" opacity="1"/>
+</g>
+<text x="167" y="104" font-size="25" fill="#98E8FF" font-weight="700" letter-spacing="4" >TELEGRAM</text>
+<text x="70" y="278" font-size="150" fill="#F7FAFF" font-weight="700" letter-spacing="-6" >Reminder</text>
+<text x="73" y="425" font-size="158" fill="#81E5FF" font-weight="700" letter-spacing="-5" >Bot</text>
+</g>
   </g>
 </svg>

@@ -11,17 +11,15 @@
 | [`assets/telegram/avatar.png`](../assets/telegram/avatar.png) | Аватар Telegram, не подменяется GitHub-обложкой |
 | [`assets/telegram/welcome.png`](../assets/telegram/welcome.png) | Welcome-визуал Telegram, не подменяется GitHub-обложкой |
 
-SVG используют системные шрифты как fallback и не обращаются к внешним файлам. Палитра: тёмный синий `#09162D`, основной синий `#2869B7`, голубой `#8AE9FF`, белый `#F9FCFF`. Контрастная текстовая версия содержится в README, поэтому иллюстрация не является единственным источником информации.
+Оба SVG используют системные шрифты. На тёмно-синем фоне `#071732` использованы синий `#1859A6`, голубой `#81E5FF`, белый `#F7FAFF` и оранжевый `#FF943F`. Время на циферблате совпадает с примером в README. Смысл примера доступен и без картинки.
 
-## GitHub About · рекомендуемые значения
+## Описание About
 
-**Description:**
+> Telegram-бот для напоминаний обычными фразами и голосом. Гибкие повторы, общие задачи и уведомления к дедлайну. Локальное распознавание речи через whisper.cpp.
 
-> Telegram-бот напоминаний: естественный язык, голос, гибкие повторы, дедлайны и общие задачи. Python · aiogram · PostgreSQL.
+## Topics
 
-**Topics:**
-
-`telegram-bot`, `reminder-bot`, `python`, `aiogram`, `postgresql`, `docker-compose`, `task-management`, `voice-recognition`, `scheduling`.
+`telegram-bot`, `reminder-bot`, `reminders`, `scheduling`, `aiogram`, `python`, `postgresql`, `docker-compose`, `task-management`, `speech-recognition`, `whisper-cpp`
 
 **Website:** оставлять пустым, пока не известен подтверждённый публичный username или официальный сайт. Не публиковать примерный `t.me/...`.
 
